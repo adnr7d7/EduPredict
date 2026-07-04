@@ -1,0 +1,6 @@
+{
+  "name": "EduPredict",
+  "description": "Plateforme d'aide à la décision et d'analyse prédictive pour l'orientation scolaire, conçue pour les chefs d'établissement et conseillers pédagogiques.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

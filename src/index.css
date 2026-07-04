@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@layer base {
+  @media print {
+    /* Hide all non-printable elements */
+    .print\:hidden {
+      display: none !important;
+    }
+
+    /* Reset core application scroll-containers to flow naturally over paper pages */
+    html, body, #root, #edu-predict-app, #main-content, #app-viewport {
+      display: block !important;
+      position: static !important;
+      height: auto !important;
+      min-height: 0 !important;
+      max-height: none !important;
+      overflow: visible !important;
+      overflow-x: visible !important;
+      overflow-y: visible !important;
+      width: 100% !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      box-shadow: none !important;
+      background: white !important;
+      background-color: white !important;
+      color: black !important;
+    }
+
+    /* Set default print settings and margin rules */
+    @page {
+      size: A4 portrait;
+      margin: 20mm 15mm 20mm 15mm;
+    }
+
+    /* Page breaks */
+    .print-page-break {
+      display: block !important;
+      page-break-before: always !important;
+      break-before: page !important;
+      height: 0 !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      border: none !important;
+    }
+
+    /* Ensure precise page sizing for previews on paper */
+    #report-pages-preview {
+      border: none !important;
+      box-shadow: none !important;
+      padding: 0 !important;
+      margin: 0 !important;
+      max-width: 100% !important;
+      width: 100% !important;
+    }
+
+    /* Force background colors and graphical prints */
+    * {
+      -webkit-print-color-adjust: exact !important;
+      print-color-adjust: exact !important;
+    }
+  }
+}
